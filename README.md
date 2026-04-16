@@ -1,150 +1,68 @@
-# React + Vite
+🧠 Proyecto de Aplicación React
+Este proyecto es una aplicación web completa desarrollada con React, una popular biblioteca de JavaScript para la creación de interfaces de usuario. Proporciona una estructura básica para una aplicación web, incluyendo un componente de aplicación React, configuración de enrutamiento y estilos. La aplicación está diseñada para ser escalable, fácil de mantener y de usar.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Características
+Componente de Aplicación React: El proyecto incluye un componente principal, App.jsx, que contiene la lógica y la estructura principales de la aplicación.
+Configuración de Enrutamiento: La aplicación utiliza la biblioteca react-router-dom para habilitar el enrutamiento del lado del cliente, permitiendo a los usuarios navegar entre diferentes rutas.
+Estilo: El proyecto incluye CSS, JavaScript e iconos de Bootstrap, lo que proporciona una apariencia uniforme en toda la aplicación.
+Modo Estricto: La aplicación utiliza el Modo Estricto de React, que facilita la depuración y la detección de posibles problemas.
+Servidor de Desarrollo Vite: El proyecto utiliza Vite, un servidor de desarrollo rápido y eficiente, para compilar y servir la aplicación. 🛠️ Tecnologías utilizadas
+Frontend: React, React Router DOM, Bootstrap
+Backend: Ninguno
+Base de datos: Ninguna
+Herramientas de compilación: Vite
+Herramientas de IA: Ninguna
+Frameworks de prueba: Ninguno
+📦 Instalación
+Para instalar el proyecto, sigue estos pasos:
 
-Currently, two official plugins are available:
+Clona el repositorio con `git clone`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Accede al directorio del proyecto con `cd`.
 
-## React Compiler
+Instala las dependencias con `npm install` o `yarn install`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Inicia el servidor de desarrollo con `npm run dev` o `yarn dev`.
 
-## Expanding the ESLint configuration
+💻 Uso
+Para usar la aplicación, sigue estos pasos:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Inicia el servidor de desarrollo con `npm run dev` o `yarn dev`.
 
+Abre un navegador web y accede a http://localhost:3000.
 
+Interactúa con la aplicación navegando entre las rutas y utilizando las distintas funciones.
 
-Descripción
+📂 Estructura del proyecto
 
-TechStore es una aplicación web desarrollada en React que simula una tienda virtual de productos tecnológicos.
-Permite visualizar productos destacados, consultar precios, agregar productos al carrito y gestionar información de pago digital.
+. ├── index.html
+├── package.json
+├── vite.config.js
+├── src
+│ ├── App.jsx
+│ ├── main.jsx
+│ ├── shared
+│ │ ├── styles
+│ │ │ ├── Routes.jsx
+│ │ │ └── ...
+│ │ └── ...
+│ └── ...
+├── public
+│ └── ...
+└── ...
+📸 Capturas de pantalla
+🤝 Contribuir
+Para contribuir al proyecto, sigue estos pasos:
 
-La aplicación está diseñada con un enfoque moderno, utilizando estilos oscuros y una interfaz tipo e-commerce profesional.
+Crea un fork del repositorio con `git fork`.
 
-Características Principales
+Crea una nueva rama con `git branch`.
 
-Visualización de productos tecnológicos (laptops, celulares, monitores, accesorios).
+Realiza cambios en el código y confírmalos con `git commit`.
 
-Sistema de tarjetas (cards) dinámicas generadas mediante .map().
+Envía los cambios al repositorio remoto con `git push`.
 
-Botones de edición y eliminación de productos.
+Crea una solicitud de extracción para integrar los cambios en la rama principal.
 
-Carrito de compras con contador.
-
-Formulario de compra con datos personales y pago digital.
-
-Menú lateral desplegable (Sidebar).
-
-Diseño responsivo utilizando Bootstrap.
-
-Estilo futurista con gradientes y sombras tipo glow.
-
-Interfaz Gráfica
-
-La interfaz gráfica está compuesta por:
-
-Header
-
-Logo de TechStore.
-
-Barra de búsqueda.
-
-Botón de carrito con contador.
-
-Menú lateral desplegable.
-
-Sección Principal
-
-Productos destacados en formato grid.
-
-Cards con:
-
-Imagen
-
-Nombre
-
-Precio
-
-Botón Editar
-
-Botón Eliminar
-
-Panel lateral derecho
-
-Formulario para agregar producto al carrito.
-
-Campos:
-
-Nombre
-
-Correo electrónico
-
-Dirección
-
-Número de tarjeta
-
-Fecha de expiración
-
-CVV
-
-Footer
-
-Información del proyecto.
-
-Nombre del autor.
-
-Año actual dinámico.
-
-Arquitectura del Proyecto
-
-El proyecto está organizado bajo una estructura modular basada en componentes de React.
-
-Estructura Principal:
-src/
-│
-├── components/
-│   ├── Header.jsx
-│   ├── Content.jsx
-│   ├── Footer.jsx
-│   ├── Props.jsx
-│
-├── App.jsx
-├── main.jsx
-Tecnologías utilizadas:
-
-React JS
-
-React Router DOM
-
-Bootstrap 5
-
-JavaScript (ES6)
-
-CSS personalizado
-
- Principios aplicados:
-
-Componentización
-
-Reutilización de componentes
-
-Props
-
-Estado con useState
-
-Renderizado dinámico con map()
-
- Datos Importantes del Autor
-
- Nombre: Tomas Zuleta
-
- Proyecto: TechStore
-
- Tecnología utilizada: React + Bootstrap
-
- Año: 2026
-
- Objetivo del proyecto: Simular una tienda virtual de tecnología aplicando conceptos de React, componentes, props y diseño moderno.
+📝 Licencia
+El proyecto está bajo la licencia MIT.
